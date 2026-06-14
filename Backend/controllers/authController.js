@@ -2,6 +2,10 @@ import User from "../models/User.js";
 import bcrypt from "bcrypt";
 import jwt from "jsonwebtoken";
 
+/* ==========================
+   REGISTER
+========================== */
+
 export const register = async (req, res) => {
   try {
     const { name, email, password } = req.body;
@@ -12,6 +16,7 @@ export const register = async (req, res) => {
 
     if (existingUser) {
       return res.status(400).json({
+        success: false,
         message: "User already exists",
       });
     }
@@ -30,14 +35,23 @@ export const register = async (req, res) => {
     res.status(201).json({
       success: true,
       message: "User Registered Successfully",
-      user,
+      user: {
+        id: user._id,
+        name: user.name,
+        email: user.email,
+      },
     });
   } catch (error) {
     res.status(500).json({
+      success: false,
       message: error.message,
     });
   }
 };
+
+/* ==========================
+   LOGIN
+========================== */
 
 export const login = async (req, res) => {
   try {
@@ -49,6 +63,7 @@ export const login = async (req, res) => {
 
     if (!user) {
       return res.status(400).json({
+        success: false,
         message: "Invalid Credentials",
       });
     }
@@ -60,6 +75,7 @@ export const login = async (req, res) => {
 
     if (!isMatch) {
       return res.status(400).json({
+        success: false,
         message: "Invalid Credentials",
       });
     }
@@ -85,6 +101,7 @@ export const login = async (req, res) => {
     });
   } catch (error) {
     res.status(500).json({
+      success: false,
       message: error.message,
     });
   }
