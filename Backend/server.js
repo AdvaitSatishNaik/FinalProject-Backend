@@ -9,9 +9,17 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use((req, res, next) => {
+  console.log(req.method, req.url);
+  next();
+});
 
+app.use(cors());
 app.use(express.json());
+
+app.get("/", (req, res) => {
+  res.send("Backend Working");
+});
 
 app.use("/api/auth", authRoutes);
 
