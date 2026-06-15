@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 
 import Product from "./models/Product.js";
-import products from "./data/products.js";
+import products from "./data/luggageData.js";
 
 dotenv.config();
 
