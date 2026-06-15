@@ -5,11 +5,11 @@ import dotenv from "dotenv";
 
 import authRoutes from "./routes/authRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
-
+import productRoutes from "./routes/productRoutes.js";
 dotenv.config();
 
 const app = express();
-
+app.use(express.json());
 app.use(
   cors({
     origin: "http://localhost:5173",
@@ -17,7 +17,12 @@ app.use(
   })
 );
 
-app.use(express.json());
+app.use(
+  "/api/products",
+  productRoutes
+);
+
+
 
 app.get("/", (req, res) => {
   res.send("Backend Working");
