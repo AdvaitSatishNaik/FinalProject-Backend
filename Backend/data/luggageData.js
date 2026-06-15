@@ -1,19 +1,24 @@
-const products = [
+const luggageData = [
   {
-    id: 1,
+    name: "SKIDDLE",
     slug: "skiddle",
     category: "luggage",
-    name: "SKIDDLE",
     collection: "Cabin",
+
     price: 2850,
     originalPrice: 3353,
     discount: 15,
+
     size: "Cabin",
     stock: true,
+
     color: "Pink",
     material: "Polycarbonate",
     weight: "2.2kg",
-    description: "Kids cabin luggage designed for fun family travel.",
+
+    description:
+      "Kids cabin luggage designed for fun family travel.",
+
     features: [
       "Kids Friendly Design",
       "Scratch Resistant Shell",
@@ -21,6 +26,7 @@ const products = [
       "Lightweight Construction",
       "3 Year International Warranty",
     ],
+
     specifications: {
       height: "39.5 cm",
       width: "30 cm",
@@ -30,311 +36,210 @@ const products = [
       material: "Polycarbonate",
       warranty: "3 Years",
     },
-    thumbnail: "/products/skiddle/skiddle1.jpg",
+
+    thumbnail:
+      "/products/luggage/skiddle/skiddle1.jpg",
+
     images: [
-      "/products/skiddle/skiddle1.jpg",
-      "/products/skiddle/skiddle2.jpg",
-      "/products/skiddle/skiddle3.jpg",
-      "/products/skiddle/skiddle4.jpg",
+      "/products/luggage/skiddle/skiddle1.jpg",
+      "/products/luggage/skiddle/skiddle2.jpg",
+      "/products/luggage/skiddle/skiddle3.jpg",
+      "/products/luggage/skiddle/skiddle4.jpg",
     ],
   },
 
   {
-    id: 2,
+    name: "TRENTO",
     slug: "trento",
     category: "luggage",
-    name: "TRENTO",
-    collection: "Cabin",
+    collection: "Large",
+
     price: 6075,
     originalPrice: 7200,
     discount: 15,
-    size: "Cabin",
+
+    size: "Large",
     stock: true,
+
     color: "Blue",
     material: "Polypropylene",
-    weight: "2.5kg",
+    weight: "4.5kg",
+
     description:
-      "Premium cabin luggage for short business and leisure trips.",
+      "Premium large-size luggage with smooth wheels and durable shell.",
+
     features: [
-      "TSA Lock",
       "Expandable Storage",
+      "TSA Lock",
       "360 Spinner Wheels",
-      "Lightweight Design",
-      "3 Year International Warranty",
+      "Scratch Resistant",
+      "Lightweight Build",
     ],
+
     specifications: {
-      height: "55 cm",
-      width: "38 cm",
-      depth: "22 cm",
-      volume: "35 L",
-      weight: "2.5 kg",
+      height: "75 cm",
+      width: "50 cm",
+      depth: "32 cm",
+      volume: "95 L",
+      weight: "4.5 kg",
       material: "Polypropylene",
-      warranty: "3 Years",
+      warranty: "5 Years",
     },
-    thumbnail: "/products/trento/trento1.jpg",
+
+    thumbnail:
+      "/products/luggage/trento/trento1.jpg",
+
     images: [
-      "/products/trento/trento1.jpg",
-      "/products/trento/trento2.jpg",
-      "/products/trento/trento3.jpg",
-      "/products/trento/trento4.jpg",
+      "/products/luggage/trento/trento1.jpg",
+      "/products/luggage/trento/trento2.jpg",
+      "/products/luggage/trento/trento3.jpg",
+      "/products/luggage/trento/trento4.jpg",
     ],
   },
-
-{
-  id: 3,
-  slug: "diamo",
-  category: "luggage",
-  name: "DIAMO",
-  collection: "Cabin",
-  price: 3490,
-  originalPrice: 6980,
-  discount: 50,
-  size: "Cabin",
-  stock: true,
-  color: "Blue",
-  material: "Polypropylene",
-  weight: "2.5kg",
-
-  description:
-    "Diamo Cabin is a lightweight hard-shell suitcase designed for short trips and weekend travel. Durable construction, smooth spinner wheels and modern styling make it an ideal travel companion.",
-
-  features: [
-    "TSA Lock",
-    "360° Spinner Wheels",
-    "Scratch Resistant Shell",
-    "Lightweight Construction",
-    "3 Year International Warranty",
-  ],
-
-  specifications: {
-    height: "55 cm",
-    width: "38 cm",
-    depth: "22 cm",
-    volume: "35 L",
-    weight: "2.5 kg",
-    material: "Polypropylene",
-    warranty: "3 Years",
-  },
-
-  thumbnail: "/products/diamo/diamo1.jpg",
-
-  images: [
-    "/products/diamo/diamo1.jpg",
-    "/products/diamo/diamo2.jpg",
-    "/products/diamo/diamo3.jpg",
-    "/products/diamo/diamo4.jpg",
-  ],
-},
 
   {
-    id: 4,
-    slug: "elbrus",
+    name: "DIAMO",
+    slug: "diamo",
     category: "luggage",
-    name: "ELBRUS",
-    collection: "Cabin",
-    price: 6480,
-    originalPrice: 10800,
-    discount: 40,
-    size: "Cabin",
+    collection: "Medium",
+
+    price: 3490,
+    originalPrice: 6980,
+    discount: 50,
+
+    size: "Medium",
     stock: true,
-    color: "Navy",
+
+    color: "Grey",
     material: "Polycarbonate",
-    weight: "2.8kg",
+    weight: "3.1kg",
+
     description:
-      "Premium cabin luggage with rugged durability.",
+      "Modern medium-sized luggage ideal for business and leisure trips.",
+
     features: [
       "Premium Finish",
       "TSA Lock",
-      "Expandable Storage",
-      "Silent Spinner Wheels",
-      "5 Year International Warranty",
+      "Strong Shell",
+      "Multi-Directional Wheels",
     ],
+
     specifications: {
-      height: "55 cm",
-      width: "39 cm",
-      depth: "24 cm",
-      volume: "38 L",
-      weight: "2.8 kg",
-      material: "Polycarbonate",
-      warranty: "5 Years",
-    },
-    thumbnail: "/products/elbrus/elbrus1.jpg",
-    images: [
-      "/products/elbrus/elbrus1.jpg",
-      "/products/elbrus/elbrus2.jpg",
-      "/products/elbrus/elbrus3.jpg",
-      "/products/elbrus/elbrus4.jpg",
-    ],
-  },
-
-{
-  id: 5,
-  slug: "circurity",
-  category: "luggage",
-  name: "CIRCURITY",
-  collection: "Cabin",
-  price: 4290,
-  originalPrice: 8580,
-  discount: 50,
-  size: "Cabin",
-  stock: true,
-  color: "Green",
-  material: "Polycarbonate",
-  weight: "2.3kg",
-
-  description:
-    "Circurity is a fun and vibrant cabin luggage collection designed for modern travellers. Lightweight, durable and easy to manoeuvre.",
-
-  features: [
-    "Scratch Resistant Shell",
-    "Double Spinner Wheels",
-    "Lightweight Construction",
-    "Expandable Storage",
-    "3 Year International Warranty",
-  ],
-
-  specifications: {
-    height: "55 cm",
-    width: "38 cm",
-    depth: "22 cm",
-    volume: "35 L",
-    weight: "2.3 kg",
-    material: "Polycarbonate",
-    warranty: "3 Years",
-  },
-
-  thumbnail: "/products/circurity/circurity1.jpg",
-
-  images: [
-    "/products/circurity/circurity1.jpg",
-    "/products/circurity/circurity2.jpg",
-    "/products/circurity/circurity3.jpg",
-    "/products/circurity/circurity4.jpg",
-  ],
-},
-  {
-    id: 6,
-    slug: "trento-medium",
-    category: "luggage",
-    name: "TRENTO MEDIUM",
-    collection: "Medium",
-    price: 7999,
-    originalPrice: 9999,
-    discount: 20,
-    size: "Medium",
-    stock: true,
-    color: "Blue",
-    material: "Polypropylene",
-    weight: "3.2kg",
-    description:
-      "Trento Medium is designed for 4-5 day trips, offering lightweight construction, durable materials and smooth spinner wheels for effortless travel.",
-    features: [
-      "TSA Lock",
-      "Expandable Storage",
-      "360° Double Spinner Wheels",
-      "Premium Telescopic Handle",
-      "3 Year International Warranty",
-    ],
-    specifications: {
-      height: "68 cm",
-      width: "45 cm",
+      height: "65 cm",
+      width: "44 cm",
       depth: "28 cm",
       volume: "65 L",
-      weight: "3.2 kg",
-      material: "Polypropylene",
+      weight: "3.1 kg",
+      material: "Polycarbonate",
       warranty: "3 Years",
     },
-    thumbnail: "/products/trento/trento1.jpg",
+
+    thumbnail:
+      "/products/luggage/diamo/diamo1.jpg",
+
     images: [
-      "/products/trento/trento1.jpg",
-      "/products/trento/trento2.jpg",
-      "/products/trento/trento3.jpg",
-      "/products/trento/trento4.jpg",
+      "/products/luggage/diamo/diamo1.jpg",
+      "/products/luggage/diamo/diamo2.jpg",
+      "/products/luggage/diamo/diamo3.jpg",
+      "/products/luggage/diamo/diamo4.jpg",
     ],
   },
 
   {
-    id: 7,
-    slug: "elbrus-medium",
+    name: "ELBRUS",
+    slug: "elbrus",
     category: "luggage",
-    name: "ELBRUS MEDIUM",
-    collection: "Medium",
-    price: 8999,
-    originalPrice: 12999,
-    discount: 31,
-    size: "Medium",
-    stock: true,
-    color: "Navy",
-    material: "Polycarbonate",
-    weight: "3.4kg",
-    description:
-      "Medium luggage designed for week-long trips.",
-    features: [
-      "TSA Lock",
-      "Double Spinner Wheels",
-      "Expandable Storage",
-      "Premium Handle",
-      "5 Year Warranty",
-    ],
-    specifications: {
-      height: "68 cm",
-      width: "45 cm",
-      depth: "28 cm",
-      volume: "75 L",
-      weight: "3.4 kg",
-      material: "Polycarbonate",
-      warranty: "5 Years",
-    },
-    thumbnail: "/products/elbrus/elbrus1.jpg",
-    images: [
-      "/products/elbrus/elbrus1.jpg",
-      "/products/elbrus/elbrus2.jpg",
-      "/products/elbrus/elbrus3.jpg",
-      "/products/elbrus/elbrus4.jpg",
-    ],
-  },
-
-
-  {
-    id: 8,
-    slug: "elbrus-large",
-    category: "luggage",
-    name: "ELBRUS LARGE",
     collection: "Large",
-    price: 13999,
-    originalPrice: 17999,
-    discount: 22,
+
+    price: 5490,
+    originalPrice: 9150,
+    discount: 40,
+
     size: "Large",
     stock: true,
-    color: "Navy",
-    material: "Polycarbonate",
-    weight: "4.5kg",
+
+    color: "Black",
+    material: "Polypropylene",
+    weight: "4.8kg",
+
     description:
-      "Large premium luggage with extra packing capacity. Built for long vacations and international travel with premium styling, superior durability and smooth rolling wheels.",
+      "Spacious luggage built for long international trips.",
+
     features: [
-      "Premium TSA Lock",
-      "Silent Double Wheels",
-      "Expandable Capacity",
-      "Premium Aluminium Handle",
-      "5 Year International Warranty",
+      "Strong Outer Shell",
+      "TSA Lock",
+      "Expandable",
+      "Double Spinner Wheels",
     ],
+
     specifications: {
       height: "78 cm",
       width: "52 cm",
-      depth: "33 cm",
-      volume: "115 L",
-      weight: "4.5 kg",
-      material: "Polycarbonate",
+      depth: "34 cm",
+      volume: "110 L",
+      weight: "4.8 kg",
+      material: "Polypropylene",
       warranty: "5 Years",
     },
-    thumbnail: "/products/elbrus/elbrus1.jpg",
+
+    thumbnail:
+      "/products/luggage/elbrus/elbrus1.jpg",
+
     images: [
-      "/products/elbrus/elbrus1.jpg",
-      "/products/elbrus/elbrus2.jpg",
-      "/products/elbrus/elbrus3.jpg",
-      "/products/elbrus/elbrus4.jpg",
+      "/products/luggage/elbrus/elbrus1.jpg",
+      "/products/luggage/elbrus/elbrus2.jpg",
+      "/products/luggage/elbrus/elbrus3.jpg",
+      "/products/luggage/elbrus/elbrus4.jpg",
+    ],
+  },
+
+  {
+    name: "CIRCURITY",
+    slug: "circurity",
+    category: "luggage",
+    collection: "Medium",
+
+    price: 3990,
+    originalPrice: 7980,
+    discount: 50,
+
+    size: "Medium",
+    stock: true,
+
+    color: "Green",
+    material: "Polycarbonate",
+    weight: "3.4kg",
+
+    description:
+      "Contemporary luggage collection with stylish design.",
+
+    features: [
+      "Premium Wheels",
+      "Scratch Resistant",
+      "TSA Lock",
+      "Lightweight Construction",
+    ],
+
+    specifications: {
+      height: "68 cm",
+      width: "46 cm",
+      depth: "29 cm",
+      volume: "72 L",
+      weight: "3.4 kg",
+      material: "Polycarbonate",
+      warranty: "3 Years",
+    },
+
+    thumbnail:
+      "/products/luggage/circurity/circurity1.jpg",
+
+    images: [
+      "/products/luggage/circurity/circurity1.jpg",
+      "/products/luggage/circurity/circurity2.jpg",
+      "/products/luggage/circurity/circurity3.jpg",
+      "/products/luggage/circurity/circurity4.jpg",
     ],
   },
 ];
 
-export default products;
+export default luggageData;

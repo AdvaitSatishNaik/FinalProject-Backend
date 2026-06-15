@@ -2,7 +2,8 @@ import mongoose from "mongoose";
 import dotenv from "dotenv";
 
 import Product from "./models/Product.js";
-import products from "./data/luggageData.js";
+import luggageData from "./data/luggageData.js";
+import backpackData from "./data/backpackData.js";
 
 dotenv.config();
 
@@ -12,11 +13,14 @@ const seedProducts = async () => {
 
     console.log("MongoDB Connected");
 
-    await Product.deleteMany();
+    await Product.deleteMany({});
 
     console.log("Old Products Removed");
 
-    await Product.insertMany(products);
+    await Product.insertMany([
+      ...luggageData,
+      ...backpackData,
+    ]);
 
     console.log("Products Seeded Successfully");
 
