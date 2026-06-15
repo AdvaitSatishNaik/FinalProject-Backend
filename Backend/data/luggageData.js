@@ -52,13 +52,13 @@ const luggageData = [
     name: "TRENTO",
     slug: "trento",
     category: "luggage",
-    collection: "Large",
+    collection: "Cabin",
 
     price: 6075,
     originalPrice: 7200,
     discount: 15,
 
-    size: "Large",
+    size: "Cabin",
     stock: true,
 
     color: "Blue",
@@ -101,13 +101,13 @@ const luggageData = [
     name: "DIAMO",
     slug: "diamo",
     category: "luggage",
-    collection: "Medium",
+    collection: "Cabin",
 
     price: 3490,
     originalPrice: 6980,
     discount: 50,
 
-    size: "Medium",
+    size: "Cabin",
     stock: true,
 
     color: "Grey",
@@ -149,13 +149,13 @@ const luggageData = [
     name: "ELBRUS",
     slug: "elbrus",
     category: "luggage",
-    collection: "Large",
+    collection: "Cabin",
 
     price: 5490,
     originalPrice: 9150,
     discount: 40,
 
-    size: "Large",
+    size: "Cabin",
     stock: true,
 
     color: "Black",
@@ -197,13 +197,13 @@ const luggageData = [
     name: "CIRCURITY",
     slug: "circurity",
     category: "luggage",
-    collection: "Medium",
+    collection: "Cabin",
 
     price: 3990,
     originalPrice: 7980,
     discount: 50,
 
-    size: "Medium",
+    size: "Cabin",
     stock: true,
 
     color: "Green",
