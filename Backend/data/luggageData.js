@@ -240,6 +240,293 @@ const luggageData = [
       "/products/luggage/circurity/circurity4.jpg",
     ],
   },
+
+  {
+  name: "CIRCURITY PLUS",
+  slug: "circurityplus",
+  category: "luggage",
+  collection: "Medium",
+
+  price: 5200,
+  originalPrice: 10400,
+  discount: 50,
+
+  size: "Medium",
+  stock: false,
+
+  color: "Blue",
+  material: "Polycarbonate",
+  weight: "3.5kg",
+
+  description:
+    "Premium medium luggage with stylish circular design.",
+
+  features: [
+    "360 Spinner Wheels",
+    "TSA Lock",
+    "Lightweight",
+    "Scratch Resistant",
+  ],
+
+  specifications: {
+    height: "67 cm",
+    width: "45 cm",
+    depth: "28 cm",
+    volume: "70 L",
+    weight: "3.5 kg",
+    material: "Polycarbonate",
+    warranty: "3 Years",
+  },
+
+  thumbnail:
+    "/products/luggage/circurityplus/circurityplus1.jpg",
+
+  images: [
+    "/products/luggage/circurityplus/circurityplus1.jpg",
+    "/products/luggage/circurityplus/circurityplus2.jpg",
+    "/products/luggage/circurityplus/circurityplus3.jpg",
+    "/products/luggage/circurityplus/circurityplus4.jpg",
+  ],
+},
+
+{
+  name: "CRUX",
+  slug: "crux",
+  category: "luggage",
+  collection: "Medium",
+
+  price: 5190,
+  originalPrice: 10380,
+  discount: 50,
+
+  size: "Medium",
+  stock: true,
+
+  color: "Black",
+  material: "Polyester",
+  weight: "3.8kg",
+
+  description:
+    "Soft luggage with spacious compartments and premium finish.",
+
+  features: [
+    "Expandable",
+    "Double Wheels",
+    "TSA Lock",
+    "Softside Design",
+  ],
+
+  specifications: {
+    height: "68 cm",
+    width: "46 cm",
+    depth: "30 cm",
+    volume: "75 L",
+    weight: "3.8 kg",
+    material: "Polyester",
+    warranty: "3 Years",
+  },
+
+  thumbnail:
+    "/products/luggage/crux/crux1.jpg",
+
+  images: [
+    "/products/luggage/crux/crux1.jpg",
+    "/products/luggage/crux/crux2.jpg",
+    "/products/luggage/crux/crux3.jpg",
+    "/products/luggage/crux/crux4.jpg",
+  ],
+},
+
+{
+  name: "PHILLY",
+  slug: "philly",
+  category: "luggage",
+  collection: "Medium",
+
+  price: 6510,
+  originalPrice: 10850,
+  discount: 40,
+
+  size: "Medium",
+  stock: true,
+
+  color: "Brown",
+  material: "Polyester",
+  weight: "4.0kg",
+
+  description:
+    "Elegant soft luggage suitable for family vacations.",
+
+  features: [
+    "Expandable",
+    "Premium Fabric",
+    "TSA Lock",
+    "360 Spinner Wheels",
+  ],
+
+  specifications: {
+    height: "69 cm",
+    width: "47 cm",
+    depth: "30 cm",
+    volume: "80 L",
+    weight: "4 kg",
+    material: "Polyester",
+    warranty: "3 Years",
+  },
+
+  thumbnail:
+    "/products/luggage/philly/philly1.jpg",
+
+  images: [
+    "/products/luggage/philly/philly1.jpg",
+    "/products/luggage/philly/philly2.jpg",
+    "/products/luggage/philly/philly3.jpg",
+    "/products/luggage/philly/philly4.jpg",
+  ],
+},
+
+{
+  name: "SPLASH",
+  slug: "splash",
+  category: "luggage",
+  collection: "Medium",
+
+  price: 4080,
+  originalPrice: 4800,
+  discount: 15,
+
+  size: "Medium",
+  stock: true,
+
+  color: "Red",
+  material: "Polypropylene",
+  weight: "3.2kg",
+
+  description:
+    "Colorful travel luggage with youthful design.",
+
+  features: [
+    "Lightweight",
+    "360 Spinner Wheels",
+    "Strong Shell",
+    "Scratch Resistant",
+  ],
+
+  specifications: {
+    height: "66 cm",
+    width: "44 cm",
+    depth: "27 cm",
+    volume: "68 L",
+    weight: "3.2 kg",
+    material: "Polypropylene",
+    warranty: "3 Years",
+  },
+
+  thumbnail:
+    "/products/luggage/splash/splash1.jpg",
+
+  images: [
+    "/products/luggage/splash/splash1.jpg",
+    "/products/luggage/splash/splash2.jpg",
+    "/products/luggage/splash/splash3.jpg",
+    "/products/luggage/splash/splash4.jpg",
+  ],
+},
+
+{
+  name: "FASTFORWARD",
+  slug: "fastforward",
+  category: "luggage",
+  collection: "Large",
+
+  price: 7990,
+  originalPrice: 11400,
+  discount: 30,
+
+  size: "Large",
+  stock: true,
+
+  color: "Blue",
+  material: "Polypropylene",
+  weight: "4.7kg",
+
+  description:
+    "Large hard luggage designed for long-distance travel.",
+
+  features: [
+    "360 Spinner Wheels",
+    "TSA Lock",
+    "Expandable Storage",
+    "Scratch Resistant Shell",
+  ],
+
+  specifications: {
+    height: "78 cm",
+    width: "52 cm",
+    depth: "34 cm",
+    volume: "105 L",
+    weight: "4.7 kg",
+    material: "Polypropylene",
+    warranty: "5 Years",
+  },
+
+  thumbnail:
+    "/products/luggage/fastforward/fastforward1.jpg",
+
+  images: [
+    "/products/luggage/fastforward/fastforward1.jpg",
+    "/products/luggage/fastforward/fastforward2.jpg",
+    "/products/luggage/fastforward/fastforward3.jpg",
+    "/products/luggage/fastforward/fastforward4.jpg",
+  ],
+},
+{
+  name: "KROSSPLUS",
+  slug: "krossplus",
+  category: "luggage",
+  collection: "Large",
+
+  price: 8990,
+  originalPrice: 12850,
+  discount: 30,
+
+  size: "Large",
+  stock: true,
+
+  color: "Black",
+  material: "Polycarbonate",
+  weight: "4.9kg",
+
+  description:
+    "Premium large luggage with modern styling and spacious storage.",
+
+  features: [
+    "Double Spinner Wheels",
+    "Expandable",
+    "TSA Combination Lock",
+    "Durable Polycarbonate Shell",
+  ],
+
+  specifications: {
+    height: "80 cm",
+    width: "54 cm",
+    depth: "35 cm",
+    volume: "110 L",
+    weight: "4.9 kg",
+    material: "Polycarbonate",
+    warranty: "5 Years",
+  },
+
+  thumbnail:
+    "/products/luggage/krossplus/krossplus1.jpg",
+
+  images: [
+    "/products/luggage/krossplus/krossplus1.jpg",
+    "/products/luggage/krossplus/krossplus2.jpg",
+    "/products/luggage/krossplus/krossplus3.jpg",
+    "/products/luggage/krossplus/krossplus4.jpg",
+  ],
+}
 ];
 
 export default luggageData;
