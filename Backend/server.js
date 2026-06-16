@@ -8,6 +8,8 @@ import userRoutes from "./routes/userRoutes.js";
 import productRoutes from "./routes/productRoutes.js";
 import orderRoutes from "./routes/orderRoutes.js";
 dotenv.config();
+import sellerRoutes
+from "./routes/sellerRoutes.js";
 
 const app = express();
 app.use(express.json());
@@ -34,7 +36,7 @@ app.get("/", (req, res) => {
 
 app.use("/api/auth", authRoutes);
 app.use("/api/user", userRoutes);
-
+app.use("/api/seller", sellerRoutes);
 mongoose
   .connect(process.env.MONGODB_URL)
   .then(() => {

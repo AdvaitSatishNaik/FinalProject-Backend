@@ -23,6 +23,11 @@ const productSchema = new mongoose.Schema(
       default: 100,
     },
 
+    sellerId: {
+      type: mongoose.Schema.Types.ObjectId,
+      ref: "User",
+    },
+
     color: String,
     material: String,
     weight: String,
