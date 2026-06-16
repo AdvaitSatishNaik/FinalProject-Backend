@@ -6,6 +6,7 @@ import dotenv from "dotenv";
 import authRoutes from "./routes/authRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
 import productRoutes from "./routes/productRoutes.js";
+import orderRoutes from "./routes/orderRoutes.js";
 dotenv.config();
 
 const app = express();
@@ -22,7 +23,10 @@ app.use(
   productRoutes
 );
 
-
+app.use(
+  "/api/orders",
+  orderRoutes
+);
 
 app.get("/", (req, res) => {
   res.send("Backend Working");
