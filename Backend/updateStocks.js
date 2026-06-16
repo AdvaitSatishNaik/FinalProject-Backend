@@ -1,17 +1,41 @@
 import mongoose from "mongoose";
+import dotenv from "dotenv";
+
 import Product from "./models/Product.js";
 
-await mongoose.connect("YOUR_MONGODB_URI");
+dotenv.config();
 
-await Product.updateMany(
-  {},
-  {
-    $set: {
-      stockQuantity: 100,
-    },
+const updateStocks = async () => {
+  try {
+    await mongoose.connect(
+      process.env.MONGODB_URL
+    );
+
+    const result =
+      await Product.updateMany(
+        {},
+        {
+          $set: {
+            stockQuantity: 100,
+          },
+        }
+      );
+
+    console.log(
+      "Stock updated successfully"
+    );
+
+    console.log(result);
+
+    process.exit(0);
+  } catch (error) {
+    console.error(
+      "Error updating stock:",
+      error
+    );
+
+    process.exit(1);
   }
-);
+};
 
-console.log("All products updated to stockQuantity = 100");
-
-process.exit();
+updateStocks();
