@@ -1,5 +1,5 @@
 import express from "express";
-import { placeOrder } from "../controllers/orderController.js";
+import { placeOrder } from "../controllers/orderNumberController.js";
 
 const router = express.Router();
 
