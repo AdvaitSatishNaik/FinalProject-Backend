@@ -1,5 +1,5 @@
 import Product from "../models/Product.js";
-import Order from "../models/Order.js";
+import Order from "../models/OrderNumber.js";
 
 export const getDashboard =
   async (req, res) => {
