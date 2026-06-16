@@ -12,7 +12,16 @@ const productSchema = new mongoose.Schema(
     discount: Number,
 
     size: String,
-    stock: Boolean,
+
+    stock: {
+      type: Boolean,
+      default: true,
+    },
+
+    stockQuantity: {
+      type: Number,
+      default: 100,
+    },
 
     color: String,
     material: String,
