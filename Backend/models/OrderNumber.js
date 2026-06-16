@@ -8,6 +8,8 @@ const orderSchema = new mongoose.Schema(
       unique: true,
     },
 
+    
+
     products: [
       {
         productId: {
@@ -19,7 +21,8 @@ const orderSchema = new mongoose.Schema(
 
         quantity: Number,
 
-        price: Number,
+        price: Number
+        
       },
     ],
 
