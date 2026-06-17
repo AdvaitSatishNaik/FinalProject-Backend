@@ -38,13 +38,13 @@ const backpackData = [
     },
 
     thumbnail:
-      "/products/toodle/toodle1.jpg",
+      "/products/backpack/toodle/toodle1.jpg",
 
     images: [
-      "/products/toodle/toodle1.jpg",
-      "/products/toodle/toodle2.jpg",
-      "/products/toodle/toodle3.jpg",
-      "/products/toodle/toodle4.jpg"
+      "/products/backpack/toodle/toodle1.jpg",
+      "/products/backpack/toodle/toodle2.jpg",
+      "/products/backpack/toodle/toodle3.jpg",
+      "/products/backpack/toodle/toodle4.jpg"
     ]
   },
 
@@ -87,13 +87,13 @@ const backpackData = [
     },
 
     thumbnail:
-      "/products/coodle/coodle1.jpg",
+      "/products/backpack/coodle/coodle1.jpg",
 
     images: [
-      "/products/coodle/coodle1.jpg",
-      "/products/coodle/coodle2.jpg",
-      "/products/coodle/coodle3.jpg",
-      "/products/coodle/coodle4.jpg"
+      "/products/backpack/coodle/coodle1.jpg",
+      "/products/backpack/coodle/coodle2.jpg",
+      "/products/backpack/coodle/coodle3.jpg",
+      "/products/backpack/coodle/coodle4.jpg"
     ]
   },
 
@@ -136,13 +136,13 @@ const backpackData = [
     },
 
     thumbnail:
-      "/products/kiztopia/kiztopia1.jpg",
+      "/products/backpack/kiztopia/kiztopia1.jpg",
 
     images: [
-      "/products/kiztopia/kiztopia1.jpg",
-      "/products/kiztopia/kiztopia2.jpg",
-      "/products/kiztopia/kiztopia3.jpg",
-      "/products/kiztopia/kiztopia4.jpg"
+      "/products/backpack/kiztopia/kiztopia1.jpg",
+      "/products/backpack/kiztopia/kiztopia2.jpg",
+      "/products/backpack/kiztopia/kiztopia3.jpg",
+      "/products/backpack/kiztopia/kiztopia4.jpg"
     ]
   },
 
@@ -185,13 +185,13 @@ const backpackData = [
     },
 
     thumbnail:
-      "/products/unicorn/unicorn1.jpg",
+      "/products/backpack/unicorn/unicorn1.jpg",
 
     images: [
-      "/products/unicorn/unicorn1.jpg",
-      "/products/unicorn/unicorn2.jpg",
-      "/products/unicorn/unicorn3.jpg",
-      "/products/unicorn/unicorn4.jpg"
+      "/products/backpack/unicorn/unicorn1.jpg",
+      "/products/backpack/unicorn/unicorn2.jpg",
+      "/products/backpack/unicorn/unicorn3.jpg",
+      "/products/backpack/unicorn/unicorn4.jpg"
     ]
   }
 ];
