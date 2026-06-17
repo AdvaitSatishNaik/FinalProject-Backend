@@ -7,28 +7,31 @@ import authRoutes from "./routes/authRoutes.js";
 import userRoutes from "./routes/userRoutes.js";
 import productRoutes from "./routes/productRoutes.js";
 import orderRoutes from "./routes/orderRoutes.js";
+import sellerRoutes from "./routes/sellerRoutes.js";
+import adminUserRoutes from "./routes/adminUserRoutes.js";
+import adminSellerRoutes from "./routes/adminSellerRoutes.js";
 dotenv.config();
-import sellerRoutes
-from "./routes/sellerRoutes.js";
-
 const app = express();
 app.use(express.json());
 app.use(
   cors({
     origin: "http://localhost:5173",
     credentials: true,
-  })
+  }),
 );
 
-app.use(
-  "/api/products",
-  productRoutes
-);
+app.use("/api/products", productRoutes);
 
-app.use(
-  "/api/orders",
-  orderRoutes
-);
+app.use("/api/orders", orderRoutes);
+
+  app.use(
+    "/api/admin/users",
+    adminUserRoutes
+  );
+  app.use(
+    "/api/admin/sellers",
+    adminSellerRoutes
+  );
 
 app.get("/", (req, res) => {
   res.send("Backend Working");
@@ -44,9 +47,7 @@ mongoose
     console.log("MongoDB Connected");
 
     app.listen(process.env.PORT, () => {
-      console.log(
-        `Server running on port ${process.env.PORT}`
-      );
+      console.log(`Server running on port ${process.env.PORT}`);
     });
   })
   .catch((error) => {
