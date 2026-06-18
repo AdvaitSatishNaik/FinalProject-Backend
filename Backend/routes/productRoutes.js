@@ -5,12 +5,17 @@ import {
   getProductBySlug,
   addProduct,
 } from "../controllers/productController.js";
+
 import upload from "../middleware/uploadMiddleware.js";
 
 const router = express.Router();
+
+// GET ALL PRODUCTS
+
 router.get("/", getProducts);
 
-router.post("/", addProduct);
+// ADD PRODUCT
+
 router.post(
   "/",
   upload.fields([
@@ -22,14 +27,17 @@ router.post(
   ]),
   addProduct
 );
-router.get("/:slug", getProductBySlug);
 
-// GET PRODUCT BY SLUG
+// TEST ROUTE
+
 router.get("/hello", (req, res) => {
   res.json({
     message: "Product route working",
   });
 });
+
+// PRODUCT DETAILS
+
 router.get("/:slug", getProductBySlug);
 
 export default router;

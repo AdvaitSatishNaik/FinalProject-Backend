@@ -2,15 +2,27 @@ import Product from "../models/Product.js";
 
 // GET ALL PRODUCTS
 
-export const getProducts = async (
-  req,
-  res
-) => {
+export const getProducts = async (req, res) => {
   try {
-    const products =
-      await Product.find();
+    const products = await Product.find();
 
-    res.status(200).json(products);
+    const updatedProducts = products.map(
+      (product) => ({
+        ...product.toObject(),
+
+        thumbnail: product.thumbnail
+          ? `http://localhost:5001${product.thumbnail}`
+          : "",
+
+        images:
+          product.images?.map(
+            (image) =>
+              `http://localhost:5001${image}`
+          ) || [],
+      })
+    );
+
+    res.status(200).json(updatedProducts);
   } catch (error) {
     res.status(500).json({
       message: error.message,
@@ -18,30 +30,46 @@ export const getProducts = async (
   }
 };
 
+
+
 // GET PRODUCT BY SLUG
 
-export const getProductBySlug =
-  async (req, res) => {
-    try {
-      const product =
-        await Product.findOne({
-          slug: req.params.slug,
-        });
+export const getProductBySlug = async (
+  req,
+  res
+) => {
+  try {
+    const product = await Product.findOne({
+      slug: req.params.slug,
+    });
 
-      if (!product) {
-        return res.status(404).json({
-          message:
-            "Product not found",
-        });
-      }
-
-      res.status(200).json(product);
-    } catch (error) {
-      res.status(500).json({
-        message: error.message,
+    if (!product) {
+      return res.status(404).json({
+        message: "Product not found",
       });
     }
-  };
+
+    const updatedProduct = {
+      ...product.toObject(),
+
+      thumbnail: product.thumbnail
+        ? `http://localhost:5001${product.thumbnail}`
+        : "",
+
+      images:
+        product.images?.map(
+          (image) =>
+            `http://localhost:5001${image}`
+        ) || [],
+    };
+
+    res.status(200).json(updatedProduct);
+  } catch (error) {
+    res.status(500).json({
+      message: error.message,
+    });
+  }
+};
 
 export const addProduct = async (
   req,
