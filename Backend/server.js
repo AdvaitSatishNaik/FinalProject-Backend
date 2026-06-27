@@ -15,11 +15,16 @@ import path from "path";
 dotenv.config();
 const app = express();
 app.use(express.json());
+
+
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: [
+      "http://localhost:5173",
+      "https://final-project-frontend-1eb2lu681-advaitnaik23-6943s-projects.vercel.app",
+    ],
     credentials: true,
-  }),
+  })
 );
 
 app.use("/api/products", productRoutes);
