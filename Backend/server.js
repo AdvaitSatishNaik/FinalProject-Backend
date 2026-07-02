@@ -21,7 +21,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://final-project-frontend-1eb2lu681-advaitnaik23-6943s-projects.vercel.app",
+      "https://final-project-frontend-yy7p-jet.vercel.app",
     ],
     credentials: true,
   })
